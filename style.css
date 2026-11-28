@@ -1,0 +1,31 @@
+/* abcms plugin: layout only. Colours come from the wiki's template; the score card inside the frame stays light. */
+.dokuwiki div.abcms-embed {
+    margin: 0 0 1.4em;
+}
+
+.dokuwiki div.abcms-embed pre.abcms-source {
+    white-space: pre;
+    overflow-x: auto;
+}
+
+.dokuwiki div.abcms-embed iframe {
+    display: block;
+    width: 100%;
+    border: 0;
+}
+
+.dokuwiki div.abcms-embed div.abcms-status {
+    margin: .5em 0 0;
+}
+
+.dokuwiki div.abcms-embed .abcms-reload {
+    margin-left: .5em;
+}
+
+.dokuwiki div.abcms-embed textarea.abcms-kept {
+    display: block;
+    width: 100%;
+    margin-top: .5em;
+    font-family: monospace;
+    box-sizing: border-box;
+}

@@ -1,0 +1,7 @@
+base   abcms
+author AbcMusicStudio
+email  contact@abcmusicstudio.org
+date   2026-11-28
+name   AbcMusicStudio score
+desc   Draw, play and edit ABC music notation in the reader's browser through the AbcMusicStudio embed. The server only writes the ABC text into the page.
+url    https://github.com/jymen/abcms-dokuwiki
