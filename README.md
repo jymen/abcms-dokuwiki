@@ -1,5 +1,9 @@
 # abcms: AbcMusicStudio scores in DokuWiki
 
+> **Archived (2026-11-28).** The AbcMusicStudio wiki moved away from DokuWiki; this plugin is no
+> longer maintained. It still works against any AbcMusicStudio site that serves `/embed`. For
+> help: contact@abcmusicstudio.org.
+
 Write a tune in ABC notation inside `<abcms>` and your readers get a drawn score they can play,
 slow down, transpose and loop. Everything happens in the reader's browser, through the
 [AbcMusicStudio](https://www.abcmusicstudio.org/) embed: your server only stores and sends the
